@@ -164,7 +164,7 @@ export const PRODUCT_GLOSSARY: GlossaryItem[] = [
     category: 'app',
     definition: 'Aplicación rápida e instalable en celulares y PC que funciona como software de gestión operativa.',
     bestFor: 'Catering/Restaurantes (control de producción), empresas con personal en campo, logística y talleres.',
-    businessValue: 'Ahorro directo de hasta 30% en costos operativos/materia prima y control total de procesos en tiempo real desde el teléfono.',
+    businessValue: 'Hasta un 30% menos de desperdicio de materia prima (caso CocinerHosp) y control total de procesos en tiempo real desde el teléfono.',
   },
   {
     id: 'crm',

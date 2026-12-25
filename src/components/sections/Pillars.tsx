@@ -90,7 +90,7 @@ export async function Pillars() {
               </p>
               <div className="flex flex-wrap gap-2">
                 <span className="font-dm-mono text-xs text-nex-green bg-nex-green/10 px-2 py-1 rounded">
-                  30% menos desperdicio
+                  {t('card1_case_metric')}
                 </span>
                 <span className="font-dm-mono text-xs text-nex-green bg-nex-green/10 px-2 py-1 rounded">
                   30min → 2min
